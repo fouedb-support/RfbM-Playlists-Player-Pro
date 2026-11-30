@@ -5,7 +5,6 @@
   "short_name": "RfbM Playlists",
   "description": "Non-Stop Music - 24/24 Hours & 7/7 Days",
   "start_url": "/RfbM-Playlists-Player-Pro/",
-  "scope": "/",
   "scope": "/RfbM-Playlists-Player-Pro/",
   "display": "standalone",
   "background_color": "#000000",
